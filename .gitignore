@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.local
+*.env
+
+# Personal wallet config (keep example only)
+wallets.json
+
+# State
+state/
+*.json
+!wallets.example.json
+!package.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log

@@ -1,0 +1,17 @@
+[
+  {
+    "address": "0x2461356399fa75b23697097aa0fc45dc32d1f240",
+    "label": "Dropper",
+    "min_usd_alert": 100
+  },
+  {
+    "address": "0x13d99144cc4c9cba0a645a5725319e50cee9819a",
+    "label": "ImJustKen",
+    "min_usd_alert": 500
+  },
+  {
+    "address": "0xcee02d093c1e3a4407cd4e9d24d22064c58bba71",
+    "label": "Astonishing-Gerbil",
+    "min_usd_alert": 100
+  }
+]
